@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f8;
+  }
+  
+  .container {
+    padding: 15px;
+  }
+  
+  #map {
+    height: 85vh;
+    border-radius: 10px;
+  }
+  
+  /* Filter box */
+  .filter-box {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+  
+  /* Legend */
+  .legend {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+  }
